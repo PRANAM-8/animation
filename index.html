@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body{
+            display: flex;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 5vh;
+            padding: 10%;
+            overflow: hidden;
+
+            
+
+        }
+        .srollable-text{
+            position: absolute;
+            white-space: nowrap;
+            animation: scrollText 100s linear infinite, rotateText 4s linear infinite;
+        }
+        .blinking-text{
+            animation:blinkText 1s alternate infinite;
+            animation: bounce 2s ease-in-out infinite;
+        }
+        @keyframes scrollText{
+            0%{
+                transform: translateX(100%);
+            }
+            100%{
+                transform:translatex(-100%);
+            }
+        }
+        @keyframes blinkText{
+            0%,100%{
+                color: aqua;
+            }
+            50%{
+                color: blueviolet;
+            }
+        }@keyframes bounce{
+            0%{
+                transform:translateY(0)
+                
+            }50%{
+                transform: translateY(-50px);
+            }100%{
+                transform: translateY(0);
+            }
+        }
+        @keyframes pulseSize{
+            0%{
+                font-size: 20px;
+            }50%{
+                font-size: 30px;
+            }100%{
+                font-size: 20px;
+            }
+        }
+        @keyframes rotateText{
+            from{
+                
+                    transform: rotate(0deg);
+                
+            }to{
+                transform:rotate(360deg);
+            }
+        }
+    </style>
+    <title>CSS ANIMATION DEMO</title>
+    
+</head>
+<body>
+    <div class="srollable-text">
+        This is a scrollable text that scrolls from left to right
+    </div>
+    <div class="blinking-text">
+        <p>This is blinking text that blinks at regular interval</p>
+        <p>Show results in different line</p>
+    </div>
+
+</body>
+
+</html>
